@@ -66,9 +66,17 @@ Supported controllers advertise over BLE with a name beginning with `ATTICFAN` (
 
 ## Installation
 
-### HACS (recommended)
+This integration is in the **default catalog**, so no custom repository is needed.
 
-This integration is in the **default HACS store**, so no custom repository is needed.
+### Home Assistant 2026.11+ (Marketplace)
+
+As of 2026.11, HACS is built into Home Assistant as the **Marketplace**.
+
+1. Go to **Settings → Marketplace**
+2. Search for **QuietCool BLE**
+3. Download it, then restart Home Assistant
+
+### Older Home Assistant (standalone HACS)
 
 [![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=rwarner&repository=ha-quietcool-ble&category=integration)
 
